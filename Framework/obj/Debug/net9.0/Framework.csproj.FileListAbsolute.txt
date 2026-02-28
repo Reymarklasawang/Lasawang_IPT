@@ -1,0 +1,15 @@
+D:\IPT\LasawangGarbageBin\Framework\bin\Debug\net9.0\Framework.deps.json
+D:\IPT\LasawangGarbageBin\Framework\bin\Debug\net9.0\Framework.dll
+D:\IPT\LasawangGarbageBin\Framework\bin\Debug\net9.0\Framework.pdb
+D:\IPT\LasawangGarbageBin\Framework\bin\Debug\net9.0\Domain.dll
+D:\IPT\LasawangGarbageBin\Framework\bin\Debug\net9.0\Domain.pdb
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\Framework.csproj.AssemblyReference.cache
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\Framework.GeneratedMSBuildEditorConfig.editorconfig
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\Framework.AssemblyInfoInputs.cache
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\Framework.AssemblyInfo.cs
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\Framework.csproj.CoreCompileInputs.cache
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\Framework.csproj.Up2Date
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\Framework.dll
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\refint\Framework.dll
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\Framework.pdb
+D:\IPT\LasawangGarbageBin\Framework\obj\Debug\net9.0\ref\Framework.dll
